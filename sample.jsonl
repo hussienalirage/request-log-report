@@ -1,0 +1,9 @@
+{"method":"GET","path":"/api/shifts?range=week","status":200,"duration_ms":24}
+{"method":"GET","path":"/api/shifts?range=month","status":200,"duration_ms":36}
+{"method":"POST","path":"/api/shifts","status":201,"duration_ms":70}
+{"method":"POST","path":"/api/shifts","status":400,"duration_ms":12}
+{"method":"GET","path":"/api/summary","status":500,"duration_ms":225}
+{"method":"GET","path":"/api/summary","status":200,"duration_ms":84}
+{"method":"GET","path":"/health","status":200,"duration_ms":4}
+{"method":"GET","path":"/missing","status":404,"duration_ms":9}
+unparsed line
